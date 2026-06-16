@@ -1,0 +1,30 @@
+# Dependencies
+/vendor/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs and runtime files
+*.log
+/logs/
+/tmp/
+/cache/
+
+# Composer local artifacts
+composer.phar
+
+# PHPUnit / coverage
+/.phpunit.cache/
+/coverage/
+
+# IDEs and editors
+/.idea/
+/.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,223 @@
+{% extends "layout.twig" %}
+
+{% block content %}
+    <section class="hero-section">
+        <div class="container position-relative">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-6">
+                    <span class="hero-badge mb-4">
+                        <span class="badge rounded-pill bg-primary">Novo</span>
+                        Controle simples, decisões melhores
+                    </span>
+                    <h1 class="hero-title fw-bold mb-4">
+                        Seu dinheiro sob controle, <span class="text-gradient">sem complicação.</span>
+                    </h1>
+                    <p class="lead text-secondary mb-4">
+                        Organize receitas, acompanhe despesas e entenda sua vida financeira em um painel claro e intuitivo.
+                    </p>
+                    <div class="d-flex flex-column flex-sm-row gap-3">
+                        <a href="#" class="btn btn-primary btn-lg px-4 py-3 fw-semibold rounded-3">Começar gratuitamente</a>
+                        <a href="#recursos" class="btn btn-outline-dark btn-lg px-4 py-3 fw-semibold rounded-3">Conhecer recursos</a>
+                    </div>
+                    <div class="d-flex flex-wrap gap-4 mt-4 small text-secondary">
+                        <span>✓ Configuração rápida</span>
+                        <span>✓ Dados protegidos</span>
+                        <span>✓ Fácil de usar</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="dashboard-preview">
+                        <div class="d-flex align-items-center justify-content-between mb-4">
+                            <div>
+                                <span class="text-secondary small">Visão geral</span>
+                                <h5 class="fw-bold mb-0">Olá, bem-vindo!</h5>
+                            </div>
+                            <span class="badge text-bg-light border px-3 py-2">Junho 2026</span>
+                        </div>
+
+                        <div class="balance-card mb-3">
+                            <div class="d-flex justify-content-between align-items-start">
+                                <div>
+                                    <p class="mb-1 text-white-50">Saldo disponível</p>
+                                    <h2 class="fw-bold mb-0">R$ 12.450,00</h2>
+                                </div>
+                                <span class="badge bg-white text-primary rounded-pill">+12,5%</span>
+                            </div>
+                        </div>
+
+                        <div class="row g-3">
+                            <div class="col-sm-7">
+                                <div class="border rounded-4 p-3 h-100">
+                                    <div class="d-flex justify-content-between mb-3">
+                                        <span class="fw-semibold">Fluxo mensal</span>
+                                        <span class="small text-success fw-semibold">+ R$ 2.180</span>
+                                    </div>
+                                    <div class="chart" aria-label="Gráfico ilustrativo do fluxo mensal">
+                                        <span class="chart-bar" style="height: 38%"></span>
+                                        <span class="chart-bar" style="height: 57%"></span>
+                                        <span class="chart-bar" style="height: 46%"></span>
+                                        <span class="chart-bar" style="height: 72%"></span>
+                                        <span class="chart-bar" style="height: 64%"></span>
+                                        <span class="chart-bar" style="height: 88%"></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-sm-5">
+                                <div class="border rounded-4 p-3 h-100">
+                                    <span class="small text-secondary">Últimas movimentações</span>
+                                    <div class="d-flex align-items-center gap-2 mt-3">
+                                        <span class="transaction-icon">↑</span>
+                                        <div class="small">
+                                            <div class="fw-semibold">Receita</div>
+                                            <span class="text-success">+ R$ 850</span>
+                                        </div>
+                                    </div>
+                                    <div class="d-flex align-items-center gap-2 mt-3">
+                                        <span class="transaction-icon text-danger bg-danger-subtle">↓</span>
+                                        <div class="small">
+                                            <div class="fw-semibold">Mercado</div>
+                                            <span class="text-secondary">- R$ 230</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="value-strip">
+        <div class="container">
+            <div class="row g-0">
+                <div class="col-6 col-lg-3">
+                    <div class="value-strip-item">
+                        <strong>100% online</strong>
+                        <span>Acesse de onde estiver</span>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="value-strip-item">
+                        <strong>Sem planilhas</strong>
+                        <span>Informações organizadas</span>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="value-strip-item">
+                        <strong>Plano acessível</strong>
+                        <span>Somente o que você precisa</span>
+                    </div>
+                </div>
+                <div class="col-6 col-lg-3">
+                    <div class="value-strip-item">
+                        <strong>Suporte próximo</strong>
+                        <span>Atendimento mais humano</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="valores" class="py-5 bg-white">
+        <div class="container py-5">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-5">
+                    <span class="section-label">Um micro-SaaS feito para você</span>
+                    <h2 class="display-6 fw-bold mt-2 mb-4">Menos complexidade. Mais tempo para cuidar do seu negócio.</h2>
+                    <p class="text-secondary mb-4">
+                        O Fluxo Financeiro concentra o essencial para pequenos negócios acompanharem o caixa sem depender de sistemas caros ou difíceis de usar.
+                    </p>
+                    <a href="#recursos" class="btn btn-outline-primary fw-semibold px-4 py-2">Ver como funciona</a>
+                </div>
+
+                <div class="col-lg-7">
+                    <div class="row g-3">
+                        <div class="col-sm-6">
+                            <article class="platform-value-card">
+                                <span class="platform-value-number">01</span>
+                                <h4 class="fw-bold">Simples desde o início</h4>
+                                <p class="text-secondary mb-0">Comece rapidamente e encontre as informações importantes sem telas desnecessárias.</p>
+                            </article>
+                        </div>
+                        <div class="col-sm-6">
+                            <article class="platform-value-card">
+                                <span class="platform-value-number">02</span>
+                                <h4 class="fw-bold">Custo que faz sentido</h4>
+                                <p class="text-secondary mb-0">Uma solução enxuta para organizar as finanças sem pesar no orçamento do negócio.</p>
+                            </article>
+                        </div>
+                        <div class="col-sm-6">
+                            <article class="platform-value-card">
+                                <span class="platform-value-number">03</span>
+                                <h4 class="fw-bold">Foco no essencial</h4>
+                                <p class="text-secondary mb-0">Recursos pensados para resolver problemas reais da rotina financeira.</p>
+                            </article>
+                        </div>
+                        <div class="col-sm-6">
+                            <article class="platform-value-card">
+                                <span class="platform-value-number">04</span>
+                                <h4 class="fw-bold">Evolução contínua</h4>
+                                <p class="text-secondary mb-0">A plataforma melhora com base nas necessidades e sugestões dos usuários.</p>
+                            </article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="recursos" class="py-5">
+        <div class="container py-5">
+            <div class="row justify-content-between align-items-end mb-5">
+                <div class="col-lg-6">
+                    <span class="section-label">Tudo em um só lugar</span>
+                    <h2 class="display-6 fw-bold mt-2 mb-0">Clareza para cuidar melhor das suas finanças</h2>
+                </div>
+                <div class="col-lg-5 mt-3 mt-lg-0">
+                    <p class="text-secondary mb-0">Tenha uma visão completa da sua movimentação e transforme números em decisões mais tranquilas.</p>
+                </div>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <article class="feature-card">
+                        <span class="feature-icon fs-4 mb-4">↗</span>
+                        <h4 class="fw-bold">Receitas e despesas</h4>
+                        <p class="text-secondary mb-0">Registre movimentações e saiba exatamente para onde seu dinheiro está indo.</p>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="feature-card">
+                        <span class="feature-icon fs-4 mb-4">▥</span>
+                        <h4 class="fw-bold">Relatórios objetivos</h4>
+                        <p class="text-secondary mb-0">Visualize seu desempenho financeiro com gráficos simples e informações relevantes.</p>
+                    </article>
+                </div>
+                <div class="col-md-4">
+                    <article class="feature-card">
+                        <span class="feature-icon fs-4 mb-4">✓</span>
+                        <h4 class="fw-bold">Metas financeiras</h4>
+                        <p class="text-secondary mb-0">Defina objetivos, acompanhe seu progresso e mantenha o foco no que importa.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container pb-5">
+        <div class="cta-card p-4 p-md-5 text-white">
+            <div class="row align-items-center position-relative z-1">
+                <div class="col-lg-8">
+                    <span class="section-label text-info">Comece hoje</span>
+                    <h2 class="fw-bold mt-2 mb-2">Sua organização financeira começa agora.</h2>
+                    <p class="text-white-50 mb-lg-0">Crie sua conta e dê o primeiro passo para uma relação mais leve com o dinheiro.</p>
+                </div>
+                <div class="col-lg-4 text-lg-end mt-4 mt-lg-0">
+                    <a href="#" class="btn btn-light btn-lg px-4 fw-semibold text-primary">Criar minha conta</a>
+                </div>
+            </div>
+        </div>
+    </section>
+{% endblock %}
